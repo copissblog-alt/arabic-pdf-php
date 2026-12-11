@@ -1,0 +1,27 @@
+{
+    "name": "copissblog-alt/arabic-pdf-php",
+    "description": "Arabic PDF invoices from PHP without broken letters: TCPDF (pure PHP, shared hosting) and headless Chromium, with a font coverage check and ZATCA QR",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "arabic",
+        "pdf",
+        "tcpdf",
+        "chromium",
+        "invoice",
+        "rtl",
+        "php",
+        "zatca"
+    ],
+    "homepage": "https://github.com/copissblog-alt/arabic-pdf-php",
+    "require": {
+        "php": ">=8.1",
+        "ext-mbstring": "*",
+        "tecnickcom/tcpdf": "^6.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "Qeeid\\ArabicPdf\\": "src/"
+        }
+    }
+}
